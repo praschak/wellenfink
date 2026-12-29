@@ -1,0 +1,17 @@
+.DS_Store
+.derived/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcarchive
+*.app/
+.build/
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.log
+*.p12
+*.provisionprofile
+*.mobileprovision
+macOS/Restoration/*.safetensors

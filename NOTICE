@@ -1,0 +1,24 @@
+Wellenfink includes a native port of Apollo by Kai Li and Yi Luo.
+
+Apollo
+https://github.com/JusperLee/Apollo
+
+Apollo: Band-sequence Modeling for High-Quality Music Restoration in
+Compressed Audio
+Kai Li and Yi Luo, ICASSP 2025
+https://arxiv.org/abs/2409.08514
+
+Official pretrained model
+https://huggingface.co/JusperLee/Apollo
+
+Apollo is developed by Look2Hear. The original project acknowledges
+Apollo-Colab-Inference:
+https://github.com/jarredou/Apollo-Colab-Inference
+
+This distribution contains Apollo model and inference code adapted for
+Apple Silicon, chunked offline restoration, MLX-accelerated live inference,
+and a multi-client live radio server. These modifications and the original material are provided
+under Creative Commons Attribution-ShareAlike 4.0 International, matching
+the upstream project and model card. See LICENSE.
+
+The Apollo authors and Look2Hear do not endorse this distribution.
