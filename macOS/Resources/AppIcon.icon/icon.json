@@ -1,0 +1,8 @@
+{
+  "fill": {"automatic-gradient":"extended-srgb:0.065,0.140,0.245,1.000"},
+  "groups": [
+    {"layers":[{"image-name":"Sun.svg","name":"Sun"}],"name":"Sun","shadow":{"kind":"neutral","opacity":0.38},"translucency":{"enabled":false,"value":0.5}},
+    {"layers":[{"image-name":"Waves.svg","name":"Waves"}],"name":"Audio","shadow":{"kind":"neutral","opacity":0.4},"translucency":{"enabled":false,"value":0.5}}
+  ],
+  "supported-platforms":{"squares":"shared"}
+}

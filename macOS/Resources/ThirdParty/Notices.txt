@@ -1,0 +1,55 @@
+Wellenfink native macOS third-party notices
+
+Independent Wellenfink code is available under the MIT License.
+See Wellenfink-MIT.txt. Third-party terms apply to the adaptations below.
+https://github.com/praschak/wellenfink
+
+The app uses MLX Swift 0.33.1 and its pinned native dependencies.
+The following packages retain their original licenses and copyright notices.
+
+MLX Swift and MLX-C
+https://github.com/ml-explore/mlx-swift
+MIT License; see MLX-Swift-MIT.txt and MLX-C-MIT.txt.
+
+MLX
+https://github.com/ml-explore/mlx
+MIT License, copyright Apple Inc.; see MLX-Apple-MIT.txt.
+
+metal-cpp
+https://developer.apple.com/metal/cpp/
+Apache License 2.0; see metal-cpp-Apache-2.0.txt.
+
+nlohmann/json
+https://github.com/nlohmann/json
+MIT License, copyright Niels Lohmann; see nlohmann-json-MIT.txt.
+
+fmt
+https://github.com/fmtlib/fmt
+MIT License; see fmt-MIT.txt.
+
+Swift Numerics
+https://github.com/apple/swift-numerics
+Apache License 2.0 with the included runtime library exception;
+see swift-numerics-Apache-2.0.txt.
+
+Optional Apollo weights, converted to Float32 SafeTensors
+https://huggingface.co/JusperLee/Apollo/tree/c68bd80fdd9c0d93d2f4a833cb154624f660a561
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Apollo model and inference attribution, modifications, and the CC BY-SA 4.0
+license are in the NOTICE and LICENSE files bundled with this app.
+Apollo's authors and Look2Hear do not endorse this distribution.
+
+MPASCNet by Xinlong Deng, Yu Xia, Qiuqiang Kong, Yin Cao and Jie Jiang
+Copyright 2026 MPASCNet Authors
+https://arxiv.org/abs/2610.16416
+https://github.com/Xinghour/MPASCNet/tree/93a6bbf527d91710a65b49c01679d08af7bea387
+Apache License 2.0 (full text in metal-cpp-Apache-2.0.txt).
+The original inference implementation was ported to Swift/MLX with tiled
+attention, mixed precision, linked stereo normalization and overlapping windows.
+
+Pretrained weights from Xinghour/MPASCNet, converted to Float32 SafeTensors.
+https://huggingface.co/Xinghour/MPASCNet/tree/2703c2709dcb90bc24c35bfa272b6e6f6a7f3177
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+No endorsement by the authors is implied.

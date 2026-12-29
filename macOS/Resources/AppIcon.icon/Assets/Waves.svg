@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="wave" x1="0" y1="0" x2="0.90" y2="1"><stop stop-color="#ffce88"/><stop offset="1" stop-color="#ff6842"/></linearGradient></defs>
+  <path fill="url(#wave)" d="M193 599C403 431 603 715 831 551 Q845 540 852 553 Q859 565 844 581 C641 786 414 512 210 630 Q190 642 181 626 Q175 612 193 599Z"/>
+  <path fill="#ff9458" d="M267 657 C428 549 614 800 779 643 Q796 628 805 642 Q813 656 797 672 C635 849 448 620 285 687 Q265 696 257 682 Q251 668 267 657Z"/>
+  <path fill="#ff7252" d="M354 719 C452 687 550 790 671 757 Q685 753 688 765 Q690 776 674 783 C544 839 456 741 363 747 Q346 748 344 735 Q343 724 354 719Z"/>
+</svg>

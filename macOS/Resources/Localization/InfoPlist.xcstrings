@@ -1,0 +1,23 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wellenfink shares your stations with players on your local network. Anyone on that network with a station’s URL can listen."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wellenfink teilt deine Sender mit Playern im lokalen Netzwerk. Jeder im Netzwerk mit der Sender-URL kann zuhören."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,482 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Your station library could not be read. The original file has been preserved.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your station library could not be read. The original file has been preserved."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Senderliste konnte nicht gelesen werden. Die Originaldatei wurde beibehalten."
+          }
+        }
+      }
+    },
+    "Enter a station name.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a station name."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib einen Sendernamen ein."
+          }
+        }
+      }
+    },
+    "Enter an HTTP or HTTPS stream URL without embedded credentials.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter an HTTP or HTTPS stream URL without embedded credentials."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib eine HTTP- oder HTTPS-Stream-URL ohne eingebettete Zugangsdaten ein."
+          }
+        }
+      }
+    },
+    "This stream is already in your library.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This stream is already in your library."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Stream ist bereits in deiner Senderliste."
+          }
+        }
+      }
+    },
+    "Unsupported artwork was skipped.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported artwork was skipped."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht unterstütztes Cover wurde übersprungen."
+          }
+        }
+      }
+    },
+    "Some metadata could not be read and was skipped.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some metadata could not be read and was skipped."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einige Metadaten konnten nicht gelesen werden und wurden übersprungen."
+          }
+        }
+      }
+    },
+    "The artwork is too large for a FLAC picture block and was skipped.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The artwork is too large for a FLAC picture block and was skipped."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Cover ist zu groß für FLAC und wurde übersprungen."
+          }
+        }
+      }
+    },
+    "Metadata reading timed out. Only audio was converted.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metadata reading timed out. Only audio was converted."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zeitüberschreitung beim Lesen der Metadaten. Nur das Audio wurde konvertiert."
+          }
+        }
+      }
+    },
+    "Input and output must be different files.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Input and output must be different files."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eingabe- und Ausgabedatei müssen verschieden sein."
+          }
+        }
+      }
+    },
+    "The destination already exists. Choose a new filename.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The destination already exists. Choose a new filename."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Zieldatei existiert bereits. Wähle einen anderen Namen."
+          }
+        }
+      }
+    },
+    "The temporary output file could not be created.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The temporary output file could not be created."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die temporäre Ausgabedatei konnte nicht erstellt werden."
+          }
+        }
+      }
+    },
+    "The completed FLAC file did not pass native decoding validation.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The completed FLAC file did not pass native decoding validation."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die fertige FLAC-Datei konnte nicht erfolgreich dekodiert werden."
+          }
+        }
+      }
+    },
+    "The completed FLAC file is invalid: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The completed FLAC file is invalid: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die fertige FLAC-Datei ist ungültig: %@"
+          }
+        }
+      }
+    },
+    "The FLAC file could not be finalized: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The FLAC file could not be finalized: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die FLAC-Datei konnte nicht fertiggestellt werden: %@"
+          }
+        }
+      }
+    },
+    "The output file is already closed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The output file is already closed."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Ausgabedatei ist bereits geschlossen."
+          }
+        }
+      }
+    },
+    "The selected audio format is not supported natively.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The selected audio format is not supported natively."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ausgewählte Audioformat wird nicht unterstützt."
+          }
+        }
+      }
+    },
+    "The native audio conversion failed.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The native audio conversion failed."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audiokonvertierung ist fehlgeschlagen."
+          }
+        }
+      }
+    },
+    "The audio file could not be opened natively (status %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The audio file could not be opened natively (status %@)."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audiodatei konnte nicht geöffnet werden (Status %@)."
+          }
+        }
+      }
+    },
+    "The audio file could not be decoded natively (status %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The audio file could not be decoded natively (status %@)."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audiodatei konnte nicht dekodiert werden (Status %@)."
+          }
+        }
+      }
+    },
+    "The native audio converter failed (status %@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The native audio converter failed (status %@)."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audiokonvertierung ist fehlgeschlagen (Status %@)."
+          }
+        }
+      }
+    },
+    "The source contains invalid stereo samples.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The source contains invalid stereo samples."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Quelle enthält ungültige Stereo-Abtastwerte."
+          }
+        }
+      }
+    },
+    "The restoration model returned invalid audio.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The restoration model returned invalid audio."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Modell hat ungültige Audiodaten geliefert."
+          }
+        }
+      }
+    },
+    "The audio processor is busy. Please try again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The audio processor is busy. Please try again."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Audioverarbeitung ist ausgelastet. Versuche es erneut."
+          }
+        }
+      }
+    },
+    "Offline chunking produced an unexpected frame count.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offline chunking produced an unexpected frame count."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anzahl der verarbeiteten Audioframes ist unerwartet."
+          }
+        }
+      }
+    },
+    "The model returned invalid samples during file conversion.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model returned invalid samples during file conversion."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Modell hat bei der Konvertierung ungültige Abtastwerte geliefert."
+          }
+        }
+      }
+    },
+    "The offline overlap left an uncovered sample.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The offline overlap left an uncovered sample."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In der Überlappung der Audioblöcke fehlt ein Abtastwert."
+          }
+        }
+      }
+    },
+    "A file conversion is already running.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A file conversion is already running."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Dateikonvertierung läuft bereits."
+          }
+        }
+      }
+    },
+    "The model did not finish the file window within 30 seconds.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model did not finish the file window within 30 seconds."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Modell konnte den Audioblock nicht in 30 Sekunden verarbeiten."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
